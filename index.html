@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Basic and premium social login UI components built with HTML, CSS and JavaScript.">
+<title>Social Login UI Upgrade</title><link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>SOCIAL LOGIN<br>UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+  <section class="comparison" aria-label="Social login UI comparison">
+    <article class="example">
+      <h2>BASIC SOCIAL LOGIN</h2>
+      <div class="login-card basic-card">
+        <div class="shield" aria-hidden="true">✦</div>
+        <h3>Welcome Back</h3><p class="subtitle">Login to continue to your account.</p>
+        <div class="providers">
+          <button class="provider basic-provider" data-provider="Google"><span class="brand google">G</span><span>Continue with Google</span></button>
+          <button class="provider basic-provider" data-provider="Apple"><span class="brand apple">●</span><span>Continue with Apple</span></button>
+          <button class="provider basic-provider" data-provider="Facebook"><span class="brand facebook">f</span><span>Continue with Facebook</span></button>
+        </div>
+        <div class="divider"><span>or</span></div>
+        <button class="email-link" data-provider="Phone or email">◉ &nbsp;Log in with <strong>phone or email</strong></button>
+      </div>
+    </article>
+    <article class="example">
+      <h2>PREMIUM SOCIAL LOGIN</h2>
+      <div class="login-card premium-card">
+        <div class="shield premium-shield" aria-hidden="true">♢</div>
+        <h3>Welcome Back</h3><p class="subtitle">Login to continue to your account.</p>
+        <div class="providers">
+          <button class="provider premium-provider" data-provider="Google"><span class="brand google">G</span><span>Continue with Google</span><span class="arrow">→</span></button>
+          <button class="provider premium-provider" data-provider="Apple"><span class="brand apple">●</span><span>Continue with Apple</span><span class="arrow">→</span></button>
+          <button class="provider premium-provider" data-provider="Facebook"><span class="brand facebook">f</span><span>Continue with Facebook</span><span class="arrow">→</span></button>
+        </div>
+        <div class="divider"><span>or</span></div>
+        <button class="email-link premium-email" data-provider="Phone or email">◉ &nbsp;Log in with <strong>phone or email</strong></button>
+      </div>
+    </article>
+  </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer>Follow for more inspiration</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
